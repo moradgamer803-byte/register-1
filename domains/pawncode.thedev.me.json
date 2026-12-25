@@ -1,0 +1,13 @@
+{
+  "subdomain": "pawncode",
+  "domain": "thedev.me",
+  "email_or_discord": "Moradgamer803@gmail.com",
+  "github_username": "moradgamer803-byte",
+  "description": "Pawn 3D (PawnCode) \u2014 Three.js + three-bvh-csg + Rapier WASM JavaScript 3D game engine with live browser WebGL2 sandbox and scripting API docs",
+  "records": {
+    "CNAME": [
+      "pawncode.pages.dev"
+    ]
+  },
+  "proxied": false
+}
